@@ -1,0 +1,772 @@
+[
+  {
+    "slug": "tracker",
+    "name": "Chevrolet Tracker",
+    "brand": "Chevrolet",
+    "category": "SUV",
+    "tagline": "Compact SUV",
+    "description": "The Chevrolet Tracker is a stylish compact SUV designed for modern city life. A 1.2L turbocharged engine, advanced safety technology, and a spacious, comfortable interior deliver an excellent balance of performance, efficiency, and everyday practicality for urban driving and weekend adventures.",
+    "heroImage": "https://chevrolet.uz/assets/images/tracker/colors/05.png",
+    "priceFromUsd": 19500,
+    "quickSpecs": [
+      {
+        "label": "Power",
+        "value": "132 HP"
+      },
+      {
+        "label": "Engine",
+        "value": "1.2L Turbo"
+      },
+      {
+        "label": "Transmission",
+        "value": "6-Speed AT"
+      },
+      {
+        "label": "Drive",
+        "value": "FWD"
+      }
+    ],
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "whyCards": [
+      {
+        "title": "Turbo Efficiency",
+        "body": "1.2L turbocharged engine delivers strong power with only 6.4L/100km combined consumption."
+      },
+      {
+        "title": "Advanced Safety",
+        "body": "6 airbags, ESC, hill-start assist and a rear camera come standard across every trim."
+      },
+      {
+        "title": "Connected Cabin",
+        "body": "8\" touchscreen with Apple CarPlay & Android Auto, keeping you connected on every trip."
+      },
+      {
+        "title": "Spacious Cargo",
+        "body": "393L of trunk space, expandable to 1,370L with rear seats folded flat."
+      }
+    ],
+    "specs": [
+      {
+        "group": "Performance",
+        "rows": [
+          {
+            "label": "Engine",
+            "value": "1.2L Turbocharged Inline-4"
+          },
+          {
+            "label": "Power",
+            "value": "132 HP @ 5,200 rpm"
+          },
+          {
+            "label": "Torque",
+            "value": "200 Nm @ 1,500–4,000 rpm"
+          },
+          {
+            "label": "Transmission",
+            "value": "6-Speed Automatic"
+          },
+          {
+            "label": "Drive Type",
+            "value": "Front-Wheel Drive"
+          },
+          {
+            "label": "0–100 km/h",
+            "value": "10.5 sec"
+          },
+          {
+            "label": "Top Speed",
+            "value": "185 km/h"
+          },
+          {
+            "label": "Fuel Consumption",
+            "value": "6.4 L/100km"
+          }
+        ]
+      },
+      {
+        "group": "Dimensions",
+        "rows": [
+          {
+            "label": "Length",
+            "value": "4,547 mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,810 mm"
+          },
+          {
+            "label": "Height",
+            "value": "1,660 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,640 mm"
+          },
+          {
+            "label": "Ground Clearance",
+            "value": "178 mm"
+          },
+          {
+            "label": "Trunk Volume",
+            "value": "393 L / 1,370 L"
+          },
+          {
+            "label": "Curb Weight",
+            "value": "1,285 kg"
+          },
+          {
+            "label": "Fuel Tank",
+            "value": "45 L"
+          }
+        ]
+      },
+      {
+        "group": "Comfort & Safety",
+        "rows": [
+          {
+            "label": "Airbags",
+            "value": "6 (Front, Side, Curtain)"
+          },
+          {
+            "label": "Safety Systems",
+            "value": "ABS, EBD, ESC, HSA"
+          },
+          {
+            "label": "Camera & Sensors",
+            "value": "Rear Camera + Front/Rear Sensors"
+          },
+          {
+            "label": "Infotainment",
+            "value": "8\" Touchscreen, CarPlay/Android Auto"
+          },
+          {
+            "label": "Climate Control",
+            "value": "Automatic Dual-Zone"
+          },
+          {
+            "label": "Warranty",
+            "value": "3 Years / 100,000 km"
+          }
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://chevrolet.uz/assets/images/tracker/colors/05.png",
+        "label": "Exterior — Dark Blue"
+      },
+      {
+        "src": "https://chevrolet.uz/assets/images/tracker/colors/03.png",
+        "label": "Exterior — Red"
+      },
+      {
+        "src": "https://chevrolet.uz/assets/images/tracker/colors/02.png",
+        "label": "Exterior — White"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+        "label": "Interior Cabin"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80",
+        "label": "Dashboard & Infotainment"
+      }
+    ],
+    "trims": [
+      {
+        "name": "LT",
+        "tagline": "Essential comfort & safety",
+        "priceUsd": 19500,
+        "priceSom": "≈ 234,500,000 so'm",
+        "features": [
+          "1.2L Turbo, 6-Speed AT",
+          "6 Airbags + ESC",
+          "7\" Touchscreen",
+          "16\" Steel Wheels"
+        ]
+      },
+      {
+        "name": "LTZ",
+        "tagline": "Enhanced tech & style",
+        "priceUsd": 21800,
+        "priceSom": "≈ 262,000,000 so'm",
+        "features": [
+          "Everything in LT",
+          "8\" Touchscreen, CarPlay",
+          "Rear Camera + Sensors",
+          "17\" Alloy Wheels"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Premier",
+        "tagline": "Top-tier comfort & luxury",
+        "priceUsd": 24300,
+        "priceSom": "≈ 292,000,000 so'm",
+        "features": [
+          "Everything in LTZ",
+          "Heated Front Seats",
+          "Keyless Entry + Push Start",
+          "Dual-Zone Climate Control"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Алексей К.",
+        "vehicle": "Chevrolet Tracker",
+        "rating": 5,
+        "text": "Отличный кроссовер для города! Экономичный, маневренный, с хорошим обзором. Уже 6 месяцев без нареканий.",
+        "date": "15.01.2025"
+      },
+      {
+        "id": 2,
+        "name": "Мария С.",
+        "vehicle": "Chevrolet Tracker",
+        "rating": 5,
+        "text": "Покупала для семьи — очень довольна. Просторный салон, безопасный, дети в восторге от мультимедиа.",
+        "date": "08.01.2025"
+      },
+      {
+        "id": 3,
+        "name": "Дмитрий Р.",
+        "vehicle": "Chevrolet Tracker",
+        "rating": 4,
+        "text": "Хороший автомобиль за свои деньги. Расход топлива приятно удивил. Хотелось бы больше мощности, но для города хватает.",
+        "date": "22.12.2024"
+      }
+    ]
+  },
+  {
+    "slug": "onix",
+    "name": "Chevrolet Onix",
+    "brand": "Chevrolet",
+    "category": "Sedan",
+    "tagline": "Compact Sedan",
+    "description": "The Chevrolet Onix is a modern compact sedan designed for efficiency, comfort, and everyday driving. A responsive turbocharged engine, advanced safety features, and a refined interior deliver an enjoyable driving experience while maintaining impressive fuel economy.",
+    "heroImage": "https://chevrolet.uz/assets/images/onix/colors/01/1.png",
+    "priceFromUsd": 15900,
+    "quickSpecs": [
+      {
+        "label": "Power",
+        "value": "132 HP"
+      },
+      {
+        "label": "Engine",
+        "value": "1.2L Turbo"
+      },
+      {
+        "label": "Transmission",
+        "value": "6-Speed AT"
+      },
+      {
+        "label": "Drive",
+        "value": "FWD"
+      }
+    ],
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "whyCards": [
+      {
+        "title": "Turbo Efficiency",
+        "body": "1.2L turbocharged engine balances everyday punch with 5.8L/100km combined consumption."
+      },
+      {
+        "title": "Advanced Safety",
+        "body": "6 airbags, ESC and hill-start assist come standard across every trim in the range."
+      },
+      {
+        "title": "Connected Cabin",
+        "body": "MyLink touchscreen with Apple CarPlay & Android Auto for every commute."
+      },
+      {
+        "title": "Efficient Trunk",
+        "body": "482L of trunk space — among the largest in the compact sedan class."
+      }
+    ],
+    "specs": [
+      {
+        "group": "Performance",
+        "rows": [
+          {
+            "label": "Engine",
+            "value": "1.2L Turbocharged Inline-3"
+          },
+          {
+            "label": "Power",
+            "value": "132 HP @ 5,200 rpm"
+          },
+          {
+            "label": "Torque",
+            "value": "165 Nm @ 2,000–4,000 rpm"
+          },
+          {
+            "label": "Transmission",
+            "value": "6-Speed Automatic"
+          },
+          {
+            "label": "Drive Type",
+            "value": "Front-Wheel Drive"
+          },
+          {
+            "label": "0–100 km/h",
+            "value": "10.2 sec"
+          },
+          {
+            "label": "Top Speed",
+            "value": "190 km/h"
+          },
+          {
+            "label": "Fuel Consumption",
+            "value": "5.8 L/100km"
+          }
+        ]
+      },
+      {
+        "group": "Dimensions",
+        "rows": [
+          {
+            "label": "Length",
+            "value": "4,431 mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,730 mm"
+          },
+          {
+            "label": "Height",
+            "value": "1,469 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,569 mm"
+          },
+          {
+            "label": "Ground Clearance",
+            "value": "155 mm"
+          },
+          {
+            "label": "Trunk Volume",
+            "value": "482 L"
+          },
+          {
+            "label": "Curb Weight",
+            "value": "1,168 kg"
+          },
+          {
+            "label": "Fuel Tank",
+            "value": "44 L"
+          }
+        ]
+      },
+      {
+        "group": "Comfort & Safety",
+        "rows": [
+          {
+            "label": "Airbags",
+            "value": "6 (Front, Side, Curtain)"
+          },
+          {
+            "label": "Safety Systems",
+            "value": "ABS, EBD, ESC, HSA"
+          },
+          {
+            "label": "Camera & Sensors",
+            "value": "Rear Parking Sensors"
+          },
+          {
+            "label": "Infotainment",
+            "value": "8\" MyLink Touchscreen, CarPlay/Android Auto"
+          },
+          {
+            "label": "Climate Control",
+            "value": "Manual A/C"
+          },
+          {
+            "label": "Warranty",
+            "value": "3 Years / 100,000 km"
+          }
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://chevrolet.uz/assets/images/onix/colors/01/1.png",
+        "label": "Exterior — Summit White"
+      },
+      {
+        "src": "https://chevrolet.uz/assets/images/onix/colors/02/1.png",
+        "label": "Exterior — Switchblade Silver"
+      },
+      {
+        "src": "https://chevrolet.uz/assets/images/onix/colors/05/1.png",
+        "label": "Exterior — Red Hot"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=800&q=80",
+        "label": "Interior Cabin"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80",
+        "label": "Dashboard & Infotainment"
+      }
+    ],
+    "trims": [
+      {
+        "name": "LS",
+        "tagline": "Essential comfort & safety",
+        "priceUsd": 15900,
+        "priceSom": "≈ 191,000,000 so'm",
+        "features": [
+          "1.2L Turbo, 6-Speed AT",
+          "6 Airbags + ESC",
+          "7\" Touchscreen",
+          "15\" Steel Wheels"
+        ]
+      },
+      {
+        "name": "LT",
+        "tagline": "Enhanced tech & style",
+        "priceUsd": 17400,
+        "priceSom": "≈ 209,000,000 so'm",
+        "features": [
+          "Everything in LS",
+          "8\" Touchscreen, CarPlay",
+          "Rear Parking Sensors",
+          "16\" Alloy Wheels"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Premier",
+        "tagline": "Top-tier comfort & style",
+        "priceUsd": 19600,
+        "priceSom": "≈ 235,000,000 so'm",
+        "features": [
+          "Everything in LT",
+          "Leatherette Seats",
+          "Keyless Entry + Push Start",
+          "Automatic Climate Control"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Ольга П.",
+        "vehicle": "Chevrolet Onix",
+        "rating": 5,
+        "text": "Идеальный седан для города. Компактный, но внутри просторно. Расход топлива очень экономичный.",
+        "date": "10.01.2025"
+      },
+      {
+        "id": 2,
+        "name": "Сергей М.",
+        "vehicle": "Chevrolet Onix",
+        "rating": 5,
+        "text": "Надёжный автомобиль. Прошёл уже 20 000 км без проблем. Рекомендую!",
+        "date": "05.01.2025"
+      }
+    ]
+  },
+  {
+    "slug": "damas",
+    "name": "Chevrolet Damas",
+    "brand": "Chevrolet",
+    "category": "Van",
+    "tagline": "Compact Van",
+    "description": "The Chevrolet Damas is a compact and practical van built for everyday business and urban transportation. Known for its reliability, low operating costs, and spacious cabin, it is the perfect choice for cargo delivery, family use, and commercial applications.",
+    "heroImage": "https://chevrolet.uz/assets/images/damas/colours/01.png",
+    "priceFromUsd": 9200,
+    "quickSpecs": [
+      {
+        "label": "Power",
+        "value": "38 HP"
+      },
+      {
+        "label": "Engine",
+        "value": "0.8L Petrol"
+      },
+      {
+        "label": "Transmission",
+        "value": "5-Speed MT"
+      },
+      {
+        "label": "Capacity",
+        "value": "7 Seats"
+      }
+    ],
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "whyCards": [
+      {
+        "title": "Low Running Costs",
+        "body": "A frugal 0.8L engine keeps fuel and maintenance costs among the lowest in its class."
+      },
+      {
+        "title": "Business Ready",
+        "body": "Fold-flat rear seating switches between 7-seat passenger and cargo-van layouts in minutes."
+      },
+      {
+        "title": "Tight-City Turning",
+        "body": "A short wheelbase and compact footprint make it easy to park and maneuver on narrow streets."
+      },
+      {
+        "title": "Proven Reliability",
+        "body": "Uzbekistan's best-selling light commercial van, with parts and service available nationwide."
+      }
+    ],
+    "specs": [
+      {
+        "group": "Performance",
+        "rows": [
+          {
+            "label": "Engine",
+            "value": "0.8L Petrol Inline-3"
+          },
+          {
+            "label": "Power",
+            "value": "38 HP @ 5,600 rpm"
+          },
+          {
+            "label": "Torque",
+            "value": "59 Nm @ 3,400 rpm"
+          },
+          {
+            "label": "Transmission",
+            "value": "5-Speed Manual"
+          },
+          {
+            "label": "Drive Type",
+            "value": "Rear-Wheel Drive"
+          },
+          {
+            "label": "0–100 km/h",
+            "value": "N/A"
+          },
+          {
+            "label": "Top Speed",
+            "value": "120 km/h"
+          },
+          {
+            "label": "Fuel Consumption",
+            "value": "5.5 L/100km"
+          }
+        ]
+      },
+      {
+        "group": "Dimensions",
+        "rows": [
+          {
+            "label": "Length",
+            "value": "3,495 mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,395 mm"
+          },
+          {
+            "label": "Height",
+            "value": "1,650 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,180 mm"
+          },
+          {
+            "label": "Ground Clearance",
+            "value": "150 mm"
+          },
+          {
+            "label": "Cargo Volume",
+            "value": "Up to 2,500 L (seats folded)"
+          },
+          {
+            "label": "Curb Weight",
+            "value": "780 kg"
+          },
+          {
+            "label": "Fuel Tank",
+            "value": "38 L"
+          }
+        ]
+      },
+      {
+        "group": "Comfort & Safety",
+        "rows": [
+          {
+            "label": "Airbags",
+            "value": "Driver Airbag"
+          },
+          {
+            "label": "Safety Systems",
+            "value": "ABS"
+          },
+          {
+            "label": "Camera & Sensors",
+            "value": "—"
+          },
+          {
+            "label": "Infotainment",
+            "value": "Radio / USB"
+          },
+          {
+            "label": "Climate Control",
+            "value": "Manual A/C"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years / 60,000 km"
+          }
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://chevrolet.uz/assets/images/damas/colours/01.png",
+        "label": "Exterior — White"
+      },
+      {
+        "src": "https://chevrolet.uz/assets/images/damas/colours/02.png",
+        "label": "Exterior — Blue"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600661653561-629509216228?auto=format&fit=crop&w=800&q=80",
+        "label": "Interior Cabin"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600661653561-629509216228?auto=format&fit=crop&w=800&q=80",
+        "label": "Cargo Area"
+      }
+    ],
+    "trims": [
+      {
+        "name": "Standard",
+        "tagline": "7-seat passenger van",
+        "priceUsd": 9200,
+        "priceSom": "≈ 110,500,000 so'm",
+        "features": [
+          "0.8L Petrol, 5-Speed MT",
+          "Driver Airbag + ABS",
+          "7-Seat Layout",
+          "Radio / USB"
+        ]
+      },
+      {
+        "name": "Cargo",
+        "tagline": "Business & delivery focused",
+        "priceUsd": 8800,
+        "priceSom": "≈ 105,800,000 so'm",
+        "features": [
+          "Everything in Standard",
+          "Fold-Flat Cargo Floor",
+          "Reinforced Rear Suspension",
+          "Bulkhead Divider"
+        ],
+        "popular": true
+      },
+      {
+        "name": "Cargo Plus",
+        "tagline": "Extended warranty & fleet support",
+        "priceUsd": 9600,
+        "priceSom": "≈ 115,400,000 so'm",
+        "features": [
+          "Everything in Cargo",
+          "Extended 3-Year Warranty",
+          "Priority Fleet Servicing",
+          "Roof Rack Ready"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Фархад А.",
+        "vehicle": "Chevrolet Damas",
+        "rating": 5,
+        "text": "Лучший фургон для бизнеса! Использую для доставки уже 2 года — проблем никаких. Запчасти дешёвые, расход минимальный.",
+        "date": "12.01.2025"
+      },
+      {
+        "id": 2,
+        "name": "Тимур К.",
+        "vehicle": "Chevrolet Damas",
+        "rating": 4,
+        "text": "Рабочая лошадка. Для своего ценового сегмента — отличный вариант. Комфорта мало, но свою задачу выполняет на 100%.",
+        "date": "28.12.2024"
+      }
+    ]
+  },
+  {
+    "slug": "matiz",
+    "name": "Matiz",
+    "brand": "Chevrolet",
+    "category": "Sedan",
+    "tagline": "Compact Sedan",
+    "description": "sometheing",
+    "heroImage": "/uploads/1782990246857-iz406p.jpeg",
+    "priceFromUsd": 120000,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "quickSpecs": [
+      {
+        "label": "Power",
+        "value": "132 HP"
+      }
+    ],
+    "whyCards": [
+      {
+        "title": "Title",
+        "body": "Body Text"
+      }
+    ],
+    "specs": [
+      {
+        "group": "Performance",
+        "rows": [
+          {
+            "label": "Engine",
+            "value": "Value"
+          }
+        ]
+      },
+      {
+        "group": "Dimensions",
+        "rows": [
+          {
+            "label": "Engine",
+            "value": "Value"
+          }
+        ]
+      },
+      {
+        "group": "Comfort & Safety",
+        "rows": [
+          {
+            "label": "Engine",
+            "value": "Valie"
+          }
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://theportablewife.com/wp-content/uploads/best-places-to-take-pictures-in-paris-newfeatured.jpg",
+        "label": "Interior Cabine"
+      }
+    ],
+    "trims": [
+      {
+        "name": "LTZ",
+        "tagline": "Tagline",
+        "priceUsd": 10000,
+        "priceSom": "2132132",
+        "features": [
+          "Feuture"
+        ]
+      }
+    ]
+  }
+]

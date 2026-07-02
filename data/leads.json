@@ -1,0 +1,22 @@
+[
+  {
+    "type": "test-drive",
+    "name": "Шахзод ",
+    "phone": "940228684",
+    "vehicle": "Chevrolet Damas",
+    "date": "2026-07-17",
+    "time": "12:00",
+    "message": "хей",
+    "id": "lead-1782996119856-hnv418",
+    "createdAt": "2026-07-02T12:41:59.856Z"
+  },
+  {
+    "type": "contact",
+    "name": "Шахзод",
+    "phone": "998940228684",
+    "interest": "Грузовики средней грузоподъёмности",
+    "message": "хкй",
+    "id": "lead-1782997744792-1mkevb",
+    "createdAt": "2026-07-02T13:09:04.792Z"
+  }
+]

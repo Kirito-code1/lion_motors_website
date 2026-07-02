@@ -1,0 +1,41 @@
+# Lion Motors - Docker Compose for Production
+# Usage: docker-compose up -d
+
+services:
+  lion-motors:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lion-motors
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-changeme123}
+      - ADMIN_SESSION_SECRET=${ADMIN_SESSION_SECRET:-change-this-to-random-string}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN:-}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID:-}
+      - GA_MEASUREMENT_ID=${GA_MEASUREMENT_ID:-}
+    volumes:
+      # Persist uploaded images and vehicle data
+      - lion-motors-data:/app/data
+      - lion-motors-uploads:/app/public/uploads
+    networks:
+      - lion-motors-network
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  lion-motors-data:
+    driver: local
+  lion-motors-uploads:
+    driver: local
+
+networks:
+  lion-motors-network:
+    driver: bridge

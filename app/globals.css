@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+:root {
+  --color-ink: #0e1013;
+  --color-steel: #191c21;
+  --color-steel-2: #23272e;
+  --color-line: #33383f;
+  --color-paper: #f3efe6;
+  --color-paper-dim: #b9b6ac;
+  --color-gold: #e7a83d;
+  --color-gold-dim: #a97a2c;
+  --color-rust: #c1432c;
+  --color-mute: #8a8f98;
+}
+
+@theme inline {
+  --color-ink: var(--color-ink);
+  --color-steel: var(--color-steel);
+  --color-steel-2: var(--color-steel-2);
+  --color-line: var(--color-line);
+  --color-paper: var(--color-paper);
+  --color-paper-dim: var(--color-paper-dim);
+  --color-gold: var(--color-gold);
+  --color-gold-dim: var(--color-gold-dim);
+  --color-rust: var(--color-rust);
+  --color-mute: var(--color-mute);
+  --font-display: "Oswald", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-mono), monospace;
+}
+
+/* Signature element: spec-plate — an embossed ID-plate motif used for
+   stats, quick specs, and pricing throughout the site. Rivets in the
+   corners + monospace uppercase labels evoke a VIN/data plate. */
+.spec-plate {
+  position: relative;
+  border: 1px solid var(--color-line);
+  background: linear-gradient(180deg, var(--color-steel-2), var(--color-steel));
+  border-radius: 2px;
+}
+
+.spec-plate::before,
+.spec-plate::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-line);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4) inset;
+  top: 7px;
+}
+
+.spec-plate::before {
+  left: 7px;
+}
+
+.spec-plate::after {
+  right: 7px;
+}
+
+.spec-plate-rivet-bottom {
+  position: relative;
+}
+
+.spec-plate-rivet-bottom::before,
+.spec-plate-rivet-bottom::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-line);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4) inset;
+  bottom: 7px;
+}
+
+.spec-plate-rivet-bottom::before {
+  left: 7px;
+}
+
+.spec-plate-rivet-bottom::after {
+  right: 7px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono), monospace;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--color-gold);
+}
+
+.container-x {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .container-x {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-gold);
+  color: var(--color-ink);
+  font-weight: 600;
+  padding: 0.85rem 1.5rem;
+  border-radius: 2px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-gold:hover {
+  background: #f4bb5c;
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--color-line);
+  color: var(--color-paper);
+  font-weight: 600;
+  padding: 0.85rem 1.5rem;
+  border-radius: 2px;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.btn-outline:hover {
+  border-color: var(--color-gold);
+  background: rgba(231, 168, 61, 0.08);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
